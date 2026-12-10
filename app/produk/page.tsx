@@ -40,8 +40,6 @@ const ProdukPage = () => {
             <img src={produk.image} alt={produk.title} className="mb-3 aspect-square
              w-full object-cover" />
             <h2 className="text-xl font-semibold text-black">{produk.title}</h2>
-            <p className="text-xl text-[#707072]">{produk.category}</p>
-            <p className="mt-3 text-xl font-bold text-black">{produk.price}</p>
          </Link>
         ))}
         </div>

@@ -28,11 +28,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col">
         <header className="sticky top-0 z-50">
-          <div className="bg-black px-4 py-2 text-center text-sm font-semibold text-white sm:text-base">
-            Black Friday: Up to 30% Off Select Full Price Styles*
-          </div>
-          <div className="flex h-16 items-center gap-3 bg-[#60241E] px-4 sm:gap-6 sm:px-8 lg:px-20">
-            <Link href="/" className="shrink-0 text-xl font-semibold text-white">Store</Link>
+          <div className="flex h-16 items-center gap-3 bg-white px-4 sm:gap-6 sm:px-8 lg:px-20">
+            <Link href="/" className="shrink-0 text-xl font-semibold text-white">
+            <Image src="https://www.harley-davidson.com/ctfasset/5vy1mse9fkav/78rzR89t28gPHAepqNx7kS/19da21b034998035d965b9fbf3009739/shield-icon-black-nav.svg"
+            alt="herley" width={50} height={50}/>
+            </Link>
             <form role="search" className="mx-auto min-w-0 w-full max-w-sm">
               <input
                 type="search"
@@ -50,9 +50,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               </button>
               <Link
                 href="/login"
-                className="shrink-0 rounded-xl bg-blue-600 px-3 py-2 font-semibold text-white hover:bg-blue-500 sm:px-4"
+                className="shrink-0 rounded-xl bg-black px-3 py-2 font-semibold text-white hover:bg-gray-700 sm:px-4"
               >
-                Login
+                Masuk
               </Link>
             </div>
           </div>
